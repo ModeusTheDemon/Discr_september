@@ -1,5 +1,6 @@
 # Был использован алгоритм Форда-Фалкерсона для нахождения
 # максимального потока и минимального разреза в данном графе
+# вариант 12
 
 import numpy as np
 from collections import deque
@@ -125,7 +126,7 @@ original_matrix = [
 
 solve_problem(original_matrix, "=== Исходная задача ===")
 
-np.random.seed(42)
+np.random.seed()
 random_matrix = np.array(original_matrix)
 nonzero_indices = np.where(random_matrix > 0)
 random_values = np.random.randint(100, 1000, size=len(nonzero_indices[0]))
